@@ -4,7 +4,7 @@
 
 **English** · [Bahasa Indonesia](README.id.md)
 
-A tiny inline adapter, USB-A male → USB-A female, that lets an **iPod Classic** charge from any 5 V USB charger. It presents the Apple 5 W charger signature on the data lines. Charge only, no data.
+A small USB-A male to USB-A female adapter that lets an **iPod Classic** charge from any ordinary 5 V USB charger. It reproduces the Apple 5 W charger signature on the data lines. It is for charging only and does not transfer data.
 
 ## How it works
 
@@ -15,55 +15,41 @@ A tiny inline adapter, USB-A male → USB-A female, that lets an **iPod Classic*
 | D+ | 2.0 V | 15k / 10k |
 | D− | 2.75 V | 8k2 / 10k |
 
-5 V and GND pass through a 1 A PTC fuse. The charger's D+/D− are not connected.
+The 5 V line is protected by a 1 A PTC fuse, and GND passes straight through. The charger's D+ and D− lines are left unconnected.
 
-## Test status (honest)
+## Build
 
-| Part | Status |
-| --- | --- |
-| Perfboard build (no LED) | **Proven to charge** a 4th and a 6th generation iPod |
-| SMD PCB rev 13 | Passes ERC/DRC. **Not yet assembled or tested** |
-| SMD case v15 | Male opening test piece fits. **The full v15 case has not been printed** |
+![Assembled boards and printed cases](images/assembled.jpg)
 
-Not for the 3rd generation iPod (it charges over FireWire). **Measure D+ and D− before** you plug in an iPod. Use at your own risk.
+The adapter has been assembled and charges successfully. The case is printed in translucent PETG and held together with M2 screws.
+
+It does not work with the 3rd generation iPod, which charges over FireWire. If you build your own, measure the D+ and D− voltages before plugging in an iPod.
 
 ## Contents
 
 | Folder | Contents |
 | --- | --- |
-| `fabrication/` | Fabrication: rev 13 Gerbers, BOM, placement file, PCB order sheet |
+| `fabrication/` | Rev 13 Gerber files, BOM, placement file and PCB order sheet |
 | `kicad/` | KiCad 10 project and the scripts that generate it |
-| `case/` | Case: STL, OpenSCAD source, [3D viewer](case/live_3d.html) (download, then open in a browser) |
+| `case/` | STL files, OpenSCAD source and [3D viewer](case/live_3d.html) (download, then open in a browser) |
 | `docs/` | Assembly guide, shopping list, component placement sheet (Indonesian); QC card (English) |
-| `perfboard/` | Layout of the proven perfboard version |
-| `logo/` | Silkscreen logo |
+| `perfboard/` | Layout of the perfboard version |
+| `logo/` | Logo for the PCB silkscreen |
 
-PCB: 32.5 × 18 mm, 2 layers, FR4 1.6 mm, 1206 SMD parts.
+PCB specifications: 32.5 × 18 mm, 2 layers, 1.6 mm FR4, 1206 SMD components.
 
 ![PCB top and bottom](images/pcb.png)
 
 ### Case
 
-![Case exploding and reassembling](images/case.gif)
+![Animation of the case opening and closing](images/case.gif)
 
 ### Perfboard prototype
 
 ![Perfboard](images/perfboard_top.jpg)
 
-## Regenerating the files
-
-```
-"C:\Program Files\KiCad\10.0\bin\python.exe" kicad\tools\gen_kicad_smd.py
-openscad -D "part=\"top\"" -o case_top.stl case\ipod_adapter_case_smd.scad
-```
-
-## Contributors
-
-- [ftrsm](https://ftrsm.github.io)
-- Claude (AI, Anthropic): schematic, PCB, case and documentation
-
 ## License
 
-[MIT](LICENSE). The vampire logo and motto are the project owner's own work and are not covered by this license.
+[MIT](LICENSE).
 
 *Apple and iPod are trademarks of Apple Inc. This project is not affiliated with Apple.*
