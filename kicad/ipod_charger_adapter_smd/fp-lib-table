@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "iPodAdapterSMD")(type "KiCad")(uri "${KIPRJMOD}/iPodAdapterSMD.pretty")(options "")(descr "Footprint konektor sesuai gambar toko"))
+)

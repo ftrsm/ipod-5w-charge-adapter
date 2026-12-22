@@ -1,0 +1,9 @@
+Comment,Designator,Footprint,Qty,LCSC Part #,Keterangan
+PTC 1A,F1,Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder,1,,"PPTC 1206, hold 1A, trip ~1.8A, 6V (mis. JK-nSMD100-6)"
+USB-A Male,J1,USB_A_Male_THT_Horizontal,1,,"USB-A male THT tidur, sesuai gambar toko (kaki 0.6 mm jarak 7.00/2.00, 2 pasak 1.0 mm, 2 angkur shell). Solder tangan"
+USB-A Female,J2,USB_A_Connfly_DS1095,1,,"USB-A female 90 derajat THT, sesuai gambar toko (13.1 x 14 x 7, kaki shell 2.3 mm jarak 13.2; setara Connfly DS1095). Solder tangan"
+15k,R1,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1,,Resistor 1206 1%
+10k,"R2,R4",R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,2,,Resistor 1206 1%
+8k2,R3,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1,,Resistor 1206 1%
+2k2,R5,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1,,"Resistor 1206 5%, untuk LED indikator"
+LED hijau,D1,LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder,1,,"LED 1206 hijau, Vf 2.0–3.2V. Katoda (tanda garis/hijau di badan) ke arah GND, lihat silkscreen"
