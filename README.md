@@ -42,7 +42,7 @@ PCB specifications: 32.5 × 18 mm, 2 layers, 1.6 mm FR4, 1206 SMD components.
 
 ### Case
 
-![Animation of the case opening and closing](images/case.gif)
+![Animation of the case opening and closing](images/case_clear.gif)
 
 ### Perfboard prototype
 

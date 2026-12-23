@@ -42,7 +42,7 @@ Spesifikasi PCB: ukuran 32,5 × 18 mm, 2 lapis, bahan FR4 1,6 mm, komponen SMD 1
 
 ### Casing
 
-![Animasi casing dibuka dan dirakit](images/case.gif)
+![Animasi casing dibuka dan dirakit](images/case_clear.gif)
 
 ### Prototipe perf board
 
